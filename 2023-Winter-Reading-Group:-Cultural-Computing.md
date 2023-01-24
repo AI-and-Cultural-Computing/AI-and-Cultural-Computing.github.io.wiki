@@ -2,7 +2,7 @@
 ## Meta note
  We're not really planning to read through entire books but rather get a sampling of texts that are informative towards the very, very broad field of cultural computing 
 ## Week 1: January 24th
- Chapter 1 + 2 of Real World of Technology, Franklin
+ Chapter 1 + 2 of [Real World of Technology](https://github.com/AI-and-Cultural-Computing/AI-and-Cultural-Computing.github.io/wiki/The-Real-World-of-Technology), Franklin
 ## Week 2: January 31st
 Talks:
  * The Algorithm of Wire-Bending https://www.youtube.com/watch?v=yWC4p3XwMIo
